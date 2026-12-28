@@ -2448,5 +2448,25 @@
     "airlines": [
       "EK"
     ]
+  },
+  {
+    "checked_at": "2026-12-28T17:26:06.152927+00:00",
+    "route": "COK-JFK",
+    "total_price": 2481.0,
+    "per_person": 1240.5,
+    "stops": 1,
+    "airlines": [
+      "EK"
+    ]
+  },
+  {
+    "checked_at": "2026-12-28T17:26:13.657108+00:00",
+    "route": "BLR-JFK",
+    "total_price": 2310.0,
+    "per_person": 1155.0,
+    "stops": 1,
+    "airlines": [
+      "EK"
+    ]
   }
 ]
